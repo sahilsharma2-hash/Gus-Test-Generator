@@ -1,0 +1,9 @@
+{
+  "name": "gus-test-generator",
+  "description": "Generate comprehensive test cases from PRD/HLD and upload to GUS Taleggio. Covers test suite creation, scenario generation, and test automation.",
+  "version": "1.0.0",
+  "author": {
+    "name": "sahilsharma2-hash"
+  },
+  "tags": ["testing", "gus", "quality-assurance", "test-automation", "taleggio"]
+}
